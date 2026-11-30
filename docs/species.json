@@ -25295,6 +25295,96 @@
    "Brazil"
   ]
  },
+ "pamphobeteus sp. nigricolor": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-11-30",
+  "inat_id": 147064,
+  "inat_name": "Pamphobeteus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/large.jpeg",
+    "credit": "(c) JDLS, some rights reserved (CC BY-NC), uploaded by JDLS",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/large.jpg",
+    "credit": "(c) John, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/large.jpeg",
+    "credit": "(c) Club de Observadores de Aves de Venecia, some rights reserved (CC BY-NC), uploaded by Club de Observadores de Aves de Venecia",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/large.jpg",
+    "credit": "(c) Jared Shorma, some rights reserved (CC BY), uploaded by Jared Shorma",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/large.jpeg",
+    "credit": "(c) lauracamacho32, some rights reserved (CC BY-NC), uploaded by lauracamacho32",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/large.jpeg",
+    "credit": "(c) andraescholz, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 154563434,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Pamphobeteus is a genus of tarantulas (family Theraphosidae) native to northwestern South America: Colombia, Ecuador, Peru, Bolivia and Brazil. It includes some of the largest spiders in the world. Pamphobeteus was first believed to be a member of the genus Lasidora, but was later distinguished by the lack of scopulae on the inferior side of the first leg femur and the differences in the organ for stridulation.",
+  "wiki": "https://en.wikipedia.org/wiki/Pamphobeteus",
+  "wild_in": [
+   "Colombia",
+   "Ecuador",
+   "Peru",
+   "Brazil"
+  ]
+ },
  "pamphobeteus sp. nigricolour": {
   "common_en": null,
   "family": "Theraphosidae",
