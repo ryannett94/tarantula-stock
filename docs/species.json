@@ -6521,6 +6521,100 @@
    "Thailand"
   ]
  },
+ "chilobrachys nanticharum": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-01",
+  "inat_id": 87407,
+  "inat_name": "Chilobrachys",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/340705388/large.jpg",
+    "credit": "(c) Standa Pavouk, some rights reserved (CC BY-NC), uploaded by Standa Pavouk",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/340705388/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/8353264/large.jpg",
+    "credit": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC-SA)",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8353264/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/322381821/large.jpeg",
+    "credit": "(c) 墨湖布清蛇, some rights reserved (CC BY-NC), uploaded by 墨湖布清蛇",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/322381821/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/204108995/large.jpg",
+    "credit": "(c) Arnab Deb, some rights reserved (CC BY-NC), uploaded by Arnab Deb",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/204108995/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/354143912/large.jpeg",
+    "credit": "(c) Haocong_Cat, some rights reserved (CC BY-NC), uploaded by Haocong_Cat",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/354143912/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/86895861/large.jpeg",
+    "credit": "(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 54606144,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/86895861/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/89875322/large.jpg",
+    "credit": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 56397870,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/89875322/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/442251303/large.jpeg",
+    "credit": "(c) Soham Gajre, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 247598976,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/442251303/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/174697658/large.jpeg",
+    "credit": "(c) Amila P Sumanapala, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 104281212,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/174697658/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/254786252/large.jpg",
+    "credit": "(c) Paul Kingsnorth, some rights reserved (CC BY-NC-ND)",
+    "from": "inat",
+    "license": "CC-BY-NC-ND",
+    "obs": 148004045,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/254786252/medium.jpg"
+   }
+  ],
+  "subfamily": "Selenocosmiinae",
+  "summary": "Chilobrachys is a genus of spider in the family Theraphosidae, found in south and east Asia.",
+  "wiki": "http://en.wikipedia.org/wiki/Chilobrachys",
+  "wild_in": [
+   "India",
+   "Sri Lanka",
+   "Thailand",
+   "China"
+  ]
+ },
  "chilobrachys natanicharum": {
   "common_en": "Electric Blue Tarantula",
   "family": "Theraphosidae",
