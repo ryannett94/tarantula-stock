@@ -1,16 +1,40 @@
 {
+ "So Many Legs": [
+  {
+   "url": "https://www.somanylegs.co.uk/tarantulas?page=4",
+   "title": "Tarantulas | Norfolk | So Many Legs Ltd",
+   "found": 71,
+   "frames": [
+    "https://www.somanylegs.co.uk/tarantulas?page=4",
+    "https://wix-instantsearchplus-ssl.akamaized.net/wix_widget/wix_instantsearchplus"
+   ],
+   "pounds": 72,
+   "snippet": ""
+  },
+  {
+   "url": "https://www.somanylegs.co.uk/shop",
+   "title": "Other Spiders | So Many Legs Ltd | Essex",
+   "found": 2,
+   "frames": [
+    "https://www.somanylegs.co.uk/shop",
+    "https://wix-instantsearchplus-ssl.akamaized.net/wix_widget/wix_instantsearchplus"
+   ],
+   "pounds": 3,
+   "snippet": ""
+  }
+ ],
  "Portsmouth Tarantulas": [
   {
    "url": "https://www.portsmouthtarantulas.co.uk/shop-1/Slings-c27598628",
    "title": "Shop | Portsmouth Tarantulas",
-   "found": 25,
+   "found": 26,
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Slings-c27598628",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/Slings-c27598628?pageId=u3qgp&compId=TPASect",
-    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
-    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
+    "https://wix.ecwid.com/wix/app/store/Slings-c27598628?lang=en&dateNumberFormat=en",
+    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
+    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
    ],
    "pounds": 0,
    "snippet": ""
@@ -18,7 +42,7 @@
   {
    "url": "https://www.portsmouthtarantulas.co.uk/shop-1",
    "title": "Shop | Portsmouth Tarantulas",
-   "found": 8,
+   "found": 7,
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1",
     "about:blank",
@@ -52,10 +76,10 @@
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Females-c65002123",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/Females-c65002123?lang=en&dateNumberFormat=e",
-    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
-    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
+    "https://wix.ecwid.com/wix/app/store/Females-c65002123?pageId=u3qgp&compId=TPASec",
+    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
+    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
    ],
    "pounds": 0,
    "snippet": ""
@@ -67,10 +91,10 @@
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Males-c31298501",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/Males-c31298501?pageId=u3qgp&compId=TPASecti",
-    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
-    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
+    "https://wix.ecwid.com/wix/app/store/Males-c31298501?lang=en&dateNumberFormat=en-",
+    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
+    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
    ],
    "pounds": 0,
    "snippet": ""
@@ -97,10 +121,10 @@
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Old-Worlds-c200035254",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/Old-Worlds-c200035254?pageId=u3qgp&compId=TP",
-    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
-    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
+    "https://wix.ecwid.com/wix/app/store/Old-Worlds-c200035254?lang=en&dateNumberForm",
+    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
+    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
    ],
    "pounds": 0,
    "snippet": "Skip to Main Content\n\nDo you need your order later? - Leave a note at checkout and well delay shipping.\n\nSORRY WE DO NOT SHIP TO NORTHERN IRELAND. Orders will be cancelled and refund may take 14 working days!!\n\nThe next show we are attending is: South East Arachnid Show Jan 31st 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\n\nHome\n\nShop\n\nContact\n\nFAQ\n\nMerchandise\n\nVideos & Reviews\n\nAbout Us\n\nShipping Information\nOur last day of shipping before Christmas will be 17/12/2026. The website w"
@@ -111,6 +135,7 @@
    "found": 0,
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/New-Worlds-c200034004",
+    "about:blank",
     "https://wix.ecwid.com/wix/app/store/New-Worlds-c200034004?pageId=u3qgp&compId=TP",
     "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
     "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
@@ -125,7 +150,6 @@
    "found": 0,
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Other-Inverts-c27598626",
-    "about:blank",
     "https://wix.ecwid.com/wix/app/store/Other-Inverts-c27598626?pageId=u3qgp&compId=",
     "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
     "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
@@ -155,6 +179,7 @@
    "found": 0,
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Reptile-Supplies-c164576516",
+    "about:blank",
     "https://wix.ecwid.com/wix/app/store/Reptile-Supplies-c164576516?pageId=u3qgp&com",
     "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
     "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
@@ -162,30 +187,6 @@
    ],
    "pounds": 0,
    "snippet": "Skip to Main Content\n\nDo you need your order later? - Leave a note at checkout and well delay shipping.\n\nSORRY WE DO NOT SHIP TO NORTHERN IRELAND. Orders will be cancelled and refund may take 14 working days!!\n\nThe next show we are attending is: South East Arachnid Show Jan 31st 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\n\nHome\n\nShop\n\nContact\n\nFAQ\n\nMerchandise\n\nVideos & Reviews\n\nAbout Us\n\nShipping Information\nOur last day of shipping before Christmas will be 17/12/2026. The website w"
-  }
- ],
- "So Many Legs": [
-  {
-   "url": "https://www.somanylegs.co.uk/tarantulas?page=4",
-   "title": "Tarantulas | Norfolk | So Many Legs Ltd",
-   "found": 71,
-   "frames": [
-    "https://www.somanylegs.co.uk/tarantulas?page=4",
-    "https://wix-instantsearchplus-ssl.akamaized.net/wix_widget/wix_instantsearchplus"
-   ],
-   "pounds": 72,
-   "snippet": ""
-  },
-  {
-   "url": "https://www.somanylegs.co.uk/shop",
-   "title": "Other Spiders | So Many Legs Ltd | Essex",
-   "found": 2,
-   "frames": [
-    "https://www.somanylegs.co.uk/shop",
-    "https://wix-instantsearchplus-ssl.akamaized.net/wix_widget/wix_instantsearchplus"
-   ],
-   "pounds": 3,
-   "snippet": ""
   }
  ],
  "Spider Farm": [
@@ -456,14 +457,14 @@
   {
    "url": "https://www.exoticsatheart.com/shop/tarantulas/2?page=1&limit=180&sort_by=category_order&sort_order=asc",
    "title": "tarantulas | Exotic's @ Heart Ltd",
-   "found": 65,
+   "found": 67,
    "frames": [
     "https://www.exoticsatheart.com/shop/tarantulas/2?page=1&limit=180&sort_by=catego",
     "about:blank",
     "about:blank",
     "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html"
    ],
-   "pounds": 151,
+   "pounds": 155,
    "snippet": ""
   },
   {
