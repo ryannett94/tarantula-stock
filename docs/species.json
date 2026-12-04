@@ -10491,6 +10491,95 @@
    "Brazil"
   ]
  },
+ "dolichothele exilis": {
+  "common_en": "Exilis Bronze Tarantula",
+  "family": "Theraphosidae",
+  "fetched": "2026-12-04",
+  "inat_id": 774812,
+  "inat_name": "Dolichothele exilis",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/214390588/large.jpg",
+    "credit": "(c) Célio Moura Neto, some rights reserved (CC BY-NC), uploaded by Célio Moura Neto",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/214390588/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/109378443/large.jpg",
+    "credit": "(c) Romilson Silva Lopes Junior, some rights reserved (CC BY), uploaded by Romilson Silva Lopes Junior",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/109378443/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/180675639/large.jpeg",
+    "credit": "(c) Frederico Acaz Sonntag, some rights reserved (CC BY-NC), uploaded by Frederico Acaz Sonntag",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/180675639/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/248239393/large.jpeg",
+    "credit": "(c) Alexandre S. Michelotto, some rights reserved (CC BY-SA), uploaded by Alexandre S. Michelotto",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/248239393/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/217683613/large.jpg",
+    "credit": "(c) Breno Farias, some rights reserved (CC BY-NC), uploaded by Breno Farias",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/217683613/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/248239602/large.jpeg",
+    "credit": "(c) Alexandre S. Michelotto, some rights reserved (CC BY-SA), uploaded by Alexandre S. Michelotto",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/248239602/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/248239593/large.jpeg",
+    "credit": "(c) Alexandre S. Michelotto, some rights reserved (CC BY-SA), uploaded by Alexandre S. Michelotto",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/248239593/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/111975624/large.jpg",
+    "credit": "(c) Célio Moura Neto, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 69062671,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/111975624/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/663550622/large.jpg",
+    "credit": "(c) @lente.entomologica, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 363506556,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/663550622/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/642718108/large.jpg",
+    "credit": "(c) @lente.entomologica, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 352149386,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/642718108/medium.jpg"
+   }
+  ],
+  "subfamily": "Ischnocolinae",
+  "summary": "",
+  "wiki": null,
+  "wild_in": [
+   "Brazil"
+  ]
+ },
  "dolichothele mineirum": {
   "common_en": null,
   "family": "Theraphosidae",
@@ -13338,6 +13427,96 @@
   "common_en": "Tree Velvet Spiders",
   "family": "Eresidae",
   "fetched": "2026-11-17",
+  "inat_id": 419809,
+  "inat_name": "Gandanameno",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/194291801/large.jpeg",
+    "credit": "(c) kevin koen, some rights reserved (CC BY-SA), uploaded by kevin koen",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/194291801/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/166566535/large.jpg",
+    "credit": "(c) Arno Van Der Vyver, some rights reserved (CC BY-NC), uploaded by Arno Van Der Vyver",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/166566535/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/113316422/large.jpeg",
+    "credit": "(c) jengelhard, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/113316422/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/128019765/large.jpeg",
+    "credit": "(c) Rouxne Botha, some rights reserved (CC BY-NC), uploaded by Rouxne Botha",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/128019765/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/29152173/large.jpg",
+    "credit": "(c) Bionerds PTY Ltd, some rights reserved (CC BY-NC), uploaded by Bionerds PTY Ltd",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/29152173/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/19487403/large.jpeg",
+    "credit": "(c) peterwebb, some rights reserved (CC BY-NC), uploaded by peterwebb",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/19487403/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/544791906/large.jpg",
+    "credit": "(c) Ansie Dippenaar-Schoeman, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 302295363,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/544791906/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/101388348/large.jpeg",
+    "credit": "(c) spiderguy97, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 63199104,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/101388348/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/181960104/large.jpeg",
+    "credit": "(c) Beunay Weaven Jansen, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 108110249,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/181960104/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/191036693/large.jpeg",
+    "credit": "(c) rena79, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 113067476,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/191036693/medium.jpeg"
+   }
+  ],
+  "subfamily": null,
+  "summary": "Gandanameno is a genus of spiders in the Eresidae family. It was first described in 1967 by Lehtinen. As of 2016, it contains 5 African species.",
+  "wiki": "https://en.wikipedia.org/wiki/Gandanameno",
+  "wild_in": [
+   "South Africa"
+  ]
+ },
+ "gandanameno sp. pretoria": {
+  "common_en": "Tree Velvet Spiders",
+  "family": "Eresidae",
+  "fetched": "2026-12-04",
   "inat_id": 419809,
   "inat_name": "Gandanameno",
   "level": "genus",
@@ -32972,6 +33151,101 @@
    "Chile"
   ]
  },
+ "spinosatibiapalpus sp. blue": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-04",
+  "inat_id": 1109345,
+  "inat_name": "Spinosatibiapalpus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/276262753/large.jpeg",
+    "credit": "(c) Saifudeen Muhammad, some rights reserved (CC BY-NC), uploaded by Saifudeen Muhammad",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/276262753/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/265329781/large.jpg",
+    "credit": "(c) Standa Pavouk, some rights reserved (CC BY-NC), uploaded by Standa Pavouk",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/265329781/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/135893499/large.jpg",
+    "credit": "(c) Amy Deacon, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 82780013,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/135893499/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/423561825/large.jpeg",
+    "credit": "(c) samuelitobarra, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 237955365,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/423561825/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/249427731/large.jpeg",
+    "credit": "(c) Lora Roame, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 145232774,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/249427731/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/318534897/large.jpeg",
+    "credit": "(c) Saifudeen Muhammad, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 182667639,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/318534897/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/223325824/large.jpg",
+    "credit": "(c) mangochutn3y, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 131250115,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/223325824/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/4437379/large.jpg",
+    "credit": "(c) John Karges, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 3799565,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/4437379/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/113643837/large.jpg",
+    "credit": "(c) Luis Enrique Villegas, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 69961895,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/113643837/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/54203445/large.jpg",
+    "credit": "(c) Luis Enrique Villegas, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 34439492,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/54203445/medium.jpg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Spinosatibiapalpus is a genus of tarantulas erected by Gabriel and Sherwood in 2020 for a newly discovered species and two other previously described species bearing a unique palpal bulb morphology. The name is a reference to the spines found on the fourth section of the pedipalp in adult males. This distinctive feature was also found in Pseudhapalopus species, but because it is never mentioned in the original description of that genus, Gabriel and Sherwood called into...",
+  "wiki": "https://en.wikipedia.org/wiki/Spinosatibiapalpus",
+  "wild_in": [
+   "Trinidad and Tobago",
+   "Colombia"
+  ]
+ },
  "spinosatibiapalpus sp. colombia": {
   "common_en": null,
   "family": "Theraphosidae",
@@ -36315,6 +36589,95 @@
   "wild_in": [
    "Honduras",
    "Nicaragua"
+  ]
+ },
+ "tliltocatl epicureanum": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-04",
+  "inat_id": 1042036,
+  "inat_name": "Tliltocatl",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/11069264/large.jpg",
+    "credit": "(c) Neil DeMaster, some rights reserved (CC BY-NC), uploaded by Neil DeMaster",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/11069264/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/11448169/large.jpg",
+    "credit": "(c) Felix Fleck, some rights reserved (CC BY-NC), uploaded by Felix Fleck",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/11448169/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/45812641/large.jpg",
+    "credit": "(c) ecologorey, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/45812641/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/591113/large.JPG",
+    "credit": "(c) Luis Mora, some rights reserved (CC BY), uploaded by Luis Mora",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/591113/medium.JPG"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/7471240/large.jpeg",
+    "credit": "(c) Los Cues, Bienes Comunales, some rights reserved (CC BY-NC), uploaded by Los Cues, Bienes Comunales",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7471240/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/6578340/large.jpg",
+    "credit": "(c) J Alejandro Rios Solis, some rights reserved (CC BY-NC), uploaded by J Alejandro Rios Solis",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/6578340/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/6749899/large.jpeg",
+    "credit": "(c) Aurelio Molina Hernández., some rights reserved (CC BY-NC), uploaded by Aurelio Molina Hernández.",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/6749899/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/12276921/large.jpeg",
+    "credit": "(c) Luis Díaz-Gamboa, some rights reserved (CC BY-ND), uploaded by Luis Díaz-Gamboa",
+    "from": "inat",
+    "license": "CC-BY-ND",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/12276921/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/115589959/large.jpeg",
+    "credit": "(c) Ricard Busquets Reverte, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 71037729,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/115589959/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/27734748/large.jpeg",
+    "credit": "(c) Silvano LG, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 18113514,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/27734748/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Tliltocatl is a genus of spiders in the tarantula family Theraphosidae. It was split off from Brachypelma in 2020. Species in Tliltocatl are found predominantly in Mexico, with some species native to Central America. They are large burrowing tarantulas, without the striking red leg markings of Brachypelma species.",
+  "wiki": "https://en.wikipedia.org/wiki/Tliltocatl",
+  "wild_in": [
+   "Mexico",
+   "Guatemala"
   ]
  },
  "tliltocatl epicureanus": {
