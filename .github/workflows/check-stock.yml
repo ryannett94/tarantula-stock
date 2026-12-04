@@ -2,12 +2,15 @@ name: Check spider stock
 
 on:
   schedule:
-    # 07:40 and 18:40 UK winter time (GitHub uses UTC; runs an hour later in summer).
-    # GitHub sometimes skips scheduled runs, so each check has a backup 25 minutes later.
+    # GitHub runs scheduled jobs on a best-effort basis and sometimes drops them
+    # (both morning checks were dropped on 4 Dec 2026), so check every few hours
+    # through the day (UTC): 07:40, 08:05, 10:40, 13:40, 16:40, 18:40, 19:05, 21:40.
     - cron: "40 7 * * *"
     - cron: "5 8 * * *"
+    - cron: "40 10,13,16 * * *"
     - cron: "40 18 * * *"
     - cron: "5 19 * * *"
+    - cron: "40 21 * * *"
   workflow_dispatch: {}
   # Also run straight away whenever the shop list or tracker changes.
   push:
@@ -71,4 +74,8 @@ jobs:
           git config user.email "stock-bot@users.noreply.github.com"
           git add docs/stock.json docs/debug.json docs/species.json
           git diff --cached --quiet || git commit -m "Stock update $(date -u +%F' '%H:%M)"
-          git pull --rebase origin main && git push
+          for i in 1 2 3; do
+            # another check may have saved first: replay ours on top, newest results win
+            git pull --rebase -X theirs origin main && git push && break
+            git rebase --abort 2>/dev/null; sleep 10
+          done

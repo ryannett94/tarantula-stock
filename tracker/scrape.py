@@ -230,25 +230,38 @@ def _woo_variations(api: str, ids: list[int]) -> dict[int, dict]:
     return out
 
 
-def try_woo(base: str) -> list[dict] | None:
-    api = f"{base}/wp-json/wc/store/v1/products"
+WOO_PAGE = 50  # smaller pages: busy shops time out (504) on 100-product pages
+
+
+def _woo_products(api: str) -> list | None:
     products_all, page = [], 1
-    while page <= 30:
-        r = requests.get(api, params={"per_page": 100, "page": page}, headers=HEADERS, timeout=TIMEOUT)
-        if r.status_code != 200 or "json" not in r.headers.get("content-type", ""):
-            if page == 1:
-                return None
-            break
-        products = r.json()
+    while page <= 60:
+        r = requests.get(api, params={"per_page": WOO_PAGE, "page": page}, headers=HEADERS, timeout=TIMEOUT)
+        ok = r.status_code == 200 and "json" in r.headers.get("content-type", "")
+        products = r.json() if ok else None
         if not isinstance(products, list):
-            if page == 1:
-                return None
-            break
+            if page == 1 and r.status_code in (401, 403, 404):
+                return None  # not a WooCommerce shop (or the feed is switched off)
+            # A failure part-way through must not look like the rest sold out.
+            raise RuntimeError(f"feed page {page} failed: HTTP {r.status_code}")
         products_all += products
-        if len(products) < 100:
+        if len(products) < WOO_PAGE:
             break
         page += 1
         time.sleep(1)
+    return products_all
+
+
+def try_woo(base: str) -> list[dict] | None:
+    api = f"{base}/wp-json/wc/store/v1/products"
+    try:
+        products_all = _woo_products(api)
+    except Exception as e:  # noqa: BLE001 - shop's server hiccup: wait and read the whole feed again
+        print(f"  feed failed ({e}); retrying in 60s")
+        time.sleep(60)
+        products_all = _woo_products(api)
+    if products_all is None:
+        return None
 
     keep = []
     for p in products_all:
