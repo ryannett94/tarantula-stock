@@ -1,19 +1,4 @@
 {
- "Spider Farm": [
-  {
-   "url": "https://spiderfarm.co.uk/shop",
-   "title": "Tarantulas for Sale in the UK \u2014 Spider Farm",
-   "found": 582,
-   "frames": [
-    "https://spiderfarm.co.uk/shop",
-    "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdDFQwjAAAAAPigEvvPgE",
-    "about:blank",
-    "about:blank"
-   ],
-   "pounds": 155,
-   "snippet": ""
-  }
- ],
  "So Many Legs": [
   {
    "url": "https://www.somanylegs.co.uk/tarantulas?page=4",
@@ -91,10 +76,10 @@
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Females-c65002123",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/Females-c65002123?pageId=u3qgp&compId=TPASec",
-    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
-    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
+    "https://wix.ecwid.com/wix/app/store/Females-c65002123?lang=en&dateNumberFormat=e",
+    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
+    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
    ],
    "pounds": 0,
    "snippet": ""
@@ -120,10 +105,11 @@
    "found": 19,
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Juveniles-c27598629",
-    "https://wix.ecwid.com/wix/app/store/Juveniles-c27598629?pageId=u3qgp&compId=TPAS",
-    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
-    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
+    "about:blank",
+    "https://wix.ecwid.com/wix/app/store/Juveniles-c27598629?lang=en&dateNumberFormat",
+    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
+    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
    ],
    "pounds": 0,
    "snippet": ""
@@ -150,10 +136,10 @@
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/New-Worlds-c200034004",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/New-Worlds-c200034004?lang=en&dateNumberForm",
-    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
-    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
+    "https://wix.ecwid.com/wix/app/store/New-Worlds-c200034004?pageId=u3qgp&compId=TP",
+    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
+    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
    ],
    "pounds": 0,
    "snippet": "Skip to Main Content\n\nDo you need your order later? - Leave a note at checkout and well delay shipping.\n\nSORRY WE DO NOT SHIP TO NORTHERN IRELAND. Orders will be cancelled and refund may take 14 working days!!\n\nThe next show we are attending is: South East Arachnid Show Jan 31st 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\n\nHome\n\nShop\n\nContact\n\nFAQ\n\nMerchandise\n\nVideos & Reviews\n\nAbout Us\n\nShipping Information\nOur last day of shipping before Christmas will be 17/12/2026. The website w"
@@ -180,10 +166,10 @@
    "frames": [
     "https://www.portsmouthtarantulas.co.uk/shop-1/Starter-kits-&-equipment-c13516931",
     "about:blank",
-    "https://wix.ecwid.com/wix/app/store/Starter-kits-&-equipment-c135169315?pageId=u",
-    "https://wix.ecwid.com/wix/app/cart?pageId=u3qgp&compId=comp-molchea8&viewerCompI",
-    "https://wix.ecwid.com/wix/app/search?pageId=masterPage&compId=comp-moldl2ue&view",
-    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?pageId=mast"
+    "https://wix.ecwid.com/wix/app/store/Starter-kits-&-equipment-c135169315?lang=en&",
+    "https://wix.ecwid.com/wix/app/cart?lang=en&dateNumberFormat=en-us&isPrimaryLangu",
+    "https://wix.ecwid.com/wix/app/search?lang=en&dateNumberFormat=en-us&isPrimaryLan",
+    "https://engage.wixapps.net/chat-widget-server/renderChatWidget/index?lang=en&dat"
    ],
    "pounds": 0,
    "snippet": "Skip to Main Content\n\nDo you need your order later? - Leave a note at checkout and well delay shipping.\n\nSORRY WE DO NOT SHIP TO NORTHERN IRELAND. Orders will be cancelled and refund may take 14 working days!!\n\nThe next show we are attending is: South East Arachnid Show Jan 31st 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\nTHE NEXT SHOW WE ARE ATTENDING IS:\nSOUTH EAST ARACHNID SHOW\nJAN 31ST 2027!\n\nHome\n\nShop\n\nContact\n\nFAQ\n\nMerchandise\n\nVideos & Reviews\n\nAbout Us\n\nShipping Information\nOur last day of shipping before Christmas will be 17/12/2026. The website w"
@@ -256,6 +242,21 @@
    ],
    "pounds": 0,
    "snippet": "Skip to Main Content\nSkip to Footer\nSkip to Navigation\n(0)\nHome\nShop\nContact us\nAbout Us\nShipping\n\nLove Invertebrates?\n\n\u00a0You\u2019re in the Right Place.\n\n\u00a0\n\nWelcome to Just One More\u2014your UK-based specialist shop for ethically captive-bred jumping spiders, tarantulas, and unique exotic invertebrates.\n\nWe perfectly bridge the gap between premium care and budget-friendly keeping. From vibrant jumping spiders and stunning tarantulas to our signature, adorable 3D-printed hideouts, we provide your next dream pet and the creative custom styling to bring their habitats to life\u2014all at a highly competitive p"
+  }
+ ],
+ "Spider Farm": [
+  {
+   "url": "https://spiderfarm.co.uk/shop",
+   "title": "Tarantulas for Sale in the UK \u2014 Spider Farm",
+   "found": 582,
+   "frames": [
+    "https://spiderfarm.co.uk/shop",
+    "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdDFQwjAAAAAPigEvvPgE",
+    "about:blank",
+    "about:blank"
+   ],
+   "pounds": 155,
+   "snippet": ""
   }
  ],
  "Bugnut": [
