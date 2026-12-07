@@ -2058,6 +2058,98 @@
    "Mexico"
   ]
  },
+ "aphonopelma sp. diamondback": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 47423,
+  "inat_name": "Aphonopelma",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/324965704/large.jpg",
+    "credit": "(c) Tony Iwane, some rights reserved (CC BY-NC), uploaded by Tony Iwane",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/324965704/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/44779866/large.jpg",
+    "credit": "(c) Bryan Box, some rights reserved (CC BY-NC), uploaded by Bryan Box",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/44779866/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/18530778/large.jpg",
+    "credit": "(c) thedlund, some rights reserved (CC BY-NC), uploaded by thedlund",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/18530778/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/5216024/large.jpg",
+    "credit": "(c) vorona, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/5216024/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/241338460/large.jpeg",
+    "credit": "(c) Toby, some rights reserved (CC BY-NC), uploaded by Toby",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/241338460/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/569216/large.jpg",
+    "credit": "(c) mekvillage, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 451357,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/569216/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/2357740/large.jpg",
+    "credit": "(c) 115527224325819725585, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 1927627,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/2357740/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/10088142/large.jpeg",
+    "credit": "(c) rejoy007, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 7696733,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/10088142/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/433322742/large.jpeg",
+    "credit": "(c) hsug1747, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 243033231,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/433322742/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/164493044/large.jpg",
+    "credit": "(c) danielmarroquin24067, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 98755037,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/164493044/medium.jpg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Aphonopelma is a genus of tarantulas, members of which are native to the Americas. It includes nearly all of the North American tarantulas north of Mexico and a considerable part of the tarantulas which range into Central America. About 90 species have been described, but many, if not most, of these are inadequately studied and very little is known about them. Most are large, and like other New World tarantulas, they have urticating hairs. Most are...",
+  "wiki": "https://en.wikipedia.org/wiki/Aphonopelma",
+  "wild_in": [
+   "United States",
+   "Mexico"
+  ]
+ },
  "aphonopelma sp. el grullo": {
   "common_en": null,
   "family": "Theraphosidae",
@@ -9648,6 +9740,103 @@
    "Indonesia"
   ]
  },
+ "cyrtopholis sp. hato": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 179955,
+  "inat_name": "Cyrtopholis",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/5949447/large.jpeg",
+    "credit": "(c) Ivelisse Irizarry, some rights reserved (CC BY-NC), uploaded by Ivelisse Irizarry",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/5949447/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/253041582/large.jpg",
+    "credit": "(c) Edd Russell, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 259328059,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/253041582/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/35810002/large.jpeg",
+    "credit": "(c) Ben Machado, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 23099066,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/35810002/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/61450956/large.jpg",
+    "credit": "(c) gazabarrows, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 38645643,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/61450956/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/347161280/large.jpg",
+    "credit": "(c) Matt Bertone, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 197155872,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/347161280/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/616175473/large.jpg",
+    "credit": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "obs": 338787981,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/616175473/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/438480308/large.jpeg",
+    "credit": "(c) akoutellos, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 245693054,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/438480308/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/751359738/large.jpg",
+    "credit": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "obs": 408719992,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/751359738/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/103390121/large.jpg",
+    "credit": "(c) nataliejg, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 64320980,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/103390121/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/417272708/large.jpeg",
+    "credit": "(c) Christine McGavran, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "obs": 234694449,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/417272708/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Cyrtopholis is a genus of spiders in the Theraphosidae family. It was first described in 1892 by Simon. As of 2017, it contains 28 species.",
+  "wiki": "https://en.wikipedia.org/wiki/Cyrtopholis",
+  "wild_in": [
+   "Puerto Rico",
+   "Bahamas",
+   "United States Virgin Islands"
+  ]
+ },
  "cyrtopholis sp. hato caribbean": {
   "common_en": null,
   "family": "Theraphosidae",
@@ -10216,6 +10405,97 @@
    "Panama",
    "El Salvador",
    "Nicaragua"
+  ]
+ },
+ "devicarina guidonae": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 1659188,
+  "inat_name": "Devicarina guidonae",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/307059659/large.jpeg",
+    "credit": "(c) Jean Martins, some rights reserved (CC BY), uploaded by Jean Martins",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/307059659/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/345688998/large.jpeg",
+    "credit": "(c) Jean Martins, some rights reserved (CC BY), uploaded by Jean Martins",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/345688998/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/345688961/large.jpeg",
+    "credit": "(c) Jean Martins, some rights reserved (CC BY), uploaded by Jean Martins",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/345688961/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/345689011/large.jpeg",
+    "credit": "(c) Jean Martins, some rights reserved (CC BY), uploaded by Jean Martins",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/345689011/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/345696352/large.jpeg",
+    "credit": "(c) Jean Martins, some rights reserved (CC BY), uploaded by Jean Martins",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/345696352/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/438085148/large.jpg",
+    "credit": "(c) Henrique Nogueira, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 245494742,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/438085148/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/340337242/large.jpeg",
+    "credit": "(c) Gleiciane Gonçalves, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 193723440,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/340337242/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/448531666/large.jpeg",
+    "credit": "(c) Murilo Oliveira, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 250750933,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/448531666/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/345687744/large.jpeg",
+    "credit": "(c) Jean Martins, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 196361725,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/345687744/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/314034701/large.jpeg",
+    "credit": "(c) Antonio Leal Silva, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 180297963,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/314034701/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "",
+  "wiki": null,
+  "wild_in": [
+   "Brazil"
   ]
  },
  "diplura sanguinea": {
@@ -14660,6 +14940,95 @@
    "Brazil"
   ]
  },
+ "grammostola vachoni": {
+  "common_en": "Argentine Fossor Tarantula",
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 188855,
+  "inat_name": "Grammostola vachoni",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/244505517/large.jpeg",
+    "credit": "(c) a_f_r, some rights reserved (CC BY-NC), uploaded by a_f_r",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/244505517/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/183827328/large.jpeg",
+    "credit": "(c) diapontiamc, some rights reserved (CC BY-NC), uploaded by diapontiamc",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/183827328/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/23429650/large.jpg",
+    "credit": "(c) Nico Rossi, some rights reserved (CC BY-NC), uploaded by Nico Rossi",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/23429650/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/104699498/large.jpeg",
+    "credit": "(c) aguso, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/104699498/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/89489932/large.jpg",
+    "credit": "(c) Roberto Guller, some rights reserved (CC BY-NC-ND), uploaded by Roberto Guller",
+    "from": "inat",
+    "license": "CC-BY-NC-ND",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/89489932/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/227028293/large.jpeg",
+    "credit": "(c) Juan H. Aragon, some rights reserved (CC BY-NC), uploaded by Juan H. Aragon",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/227028293/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/65073938/large.jpg",
+    "credit": "(c) Lucas Rubio, some rights reserved (CC BY-NC), uploaded by Lucas Rubio",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/65073938/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/463398729/large.jpg",
+    "credit": "(c) RAP, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 258300777,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/463398729/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/222861751/large.jpg",
+    "credit": "(c) Luciano Peralta, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 130999671,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/222861751/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/244505623/large.jpeg",
+    "credit": "(c) a_f_r, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 142601294,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/244505623/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "",
+  "wiki": null,
+  "wild_in": [
+   "Argentina"
+  ]
+ },
  "hapalopus formosus": {
   "common_en": "Pumpkin Patch Tarantula",
   "family": "Theraphosidae",
@@ -18438,6 +18807,92 @@
   "summary": "Idiothele mira, also known as the blue-foot baboon or the trap-door tarantula, is a species of tarantula endemic to South Africa and is popularized by hobbyists for the striking blue coloration on the ventral side of the tarsi and metatarsi on each leg. Furthermore, the species is well known for belonging to one of two described genera of theraphosids that build a trapdoor, the other being Typhochlaena.",
   "wiki": "https://en.wikipedia.org/wiki/Idiothele mira",
   "wild_in": []
+ },
+ "iridopelma sp. oliveirai": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 421507,
+  "inat_name": "Iridopelma",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/108189054/large.jpg",
+    "credit": "(c) Célio Moura Neto, some rights reserved (CC BY-NC), uploaded by Célio Moura Neto",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/108189054/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/240262262/large.jpg",
+    "credit": "(c) Ívis Lorran, some rights reserved (CC BY-NC), uploaded by Ívis Lorran",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/240262262/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/10083110/large.jpg",
+    "credit": "(c) Célio Moura Neto, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/10083110/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/9766637/large.jpg",
+    "credit": "(c) Célio Moura Neto, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/9766637/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/9787310/large.jpg",
+    "credit": "(c) Célio Moura Neto, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/9787310/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/134476371/large.jpeg",
+    "credit": "(c) Helio Lourencini, some rights reserved (CC BY), uploaded by Helio Lourencini",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/134476371/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224001/large.jpeg",
+    "credit": "(c) \nRogério Bertani (2012), some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224001/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224007/large.jpeg",
+    "credit": "(c) \nRogério Bertani (2012), some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224007/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224017/large.jpeg",
+    "credit": "(c) \nRogério Bertani (2012), some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224017/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224024/large.jpeg",
+    "credit": "(c) \nRogério Bertani (2012), some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315224024/medium.jpeg"
+   }
+  ],
+  "subfamily": "Aviculariinae",
+  "summary": "Iridopelma is a genus of spiders in the family Theraphosidae (tarantulas), native to Brazil. It is characterized by very hairy legs and a bright red body with black markings.",
+  "wiki": "https://en.wikipedia.org/wiki/Iridopelma",
+  "wild_in": [
+   "Brazil"
+  ]
  },
  "iridopelma sp. rosa": {
   "common_en": null,
@@ -23901,6 +24356,94 @@
    "Zimbabwe"
   ]
  },
+ "pachistopelma bromelicola": {
+  "common_en": "Brazilian Cadet Blue Bromelia Tarantula",
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 524941,
+  "inat_name": "Pachistopelma bromelicola",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315227278/large.jpg",
+    "credit": "(c) P. Coxhead, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315227278/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315227283/large.jpg",
+    "credit": "(c) P. Coxhead, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315227283/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315226465/large.jpeg",
+    "credit": "(c) \nRogério Bertani (2012), some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315226465/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/409536420/large.jpeg",
+    "credit": "(c) Thiago Gonçalves Coronado Antunes, some rights reserved (CC BY-NC), uploaded by Thiago Gonçalves Coronado Antunes",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/409536420/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/392874669/large.jpeg",
+    "credit": "(c) globalherping, some rights reserved (CC BY-NC), uploaded by globalherping",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/392874669/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/409536773/large.jpeg",
+    "credit": "(c) Thiago Gonçalves Coronado Antunes, some rights reserved (CC BY-NC), uploaded by Thiago Gonçalves Coronado Antunes",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/409536773/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/453934774/large.jpeg",
+    "credit": "(c) Pedro H. Martins, some rights reserved (CC BY-NC), uploaded by Pedro H. Martins",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/453934774/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/409536667/large.jpeg",
+    "credit": "(c) Thiago Gonçalves Coronado Antunes, some rights reserved (CC BY-NC), uploaded by Thiago Gonçalves Coronado Antunes",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/409536667/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/534342959/large.jpg",
+    "credit": "(c) Giovane Almeida, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 296736360,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/534342959/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/435185376/large.jpeg",
+    "credit": "(c) Alexandre Lisboa Lima Ferreira, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 244006162,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/435185376/medium.jpeg"
+   }
+  ],
+  "subfamily": "Aviculariinae",
+  "summary": "Pachistopelma bromelicola is a species of tarantula, contained within the Aviculariinae subfamily. It is endemic to Brazil.",
+  "wiki": "http://en.wikipedia.org/wiki/Pachistopelma_bromelicola",
+  "wild_in": [
+   "Brazil"
+  ]
+ },
  "pachistopelma rufonigrum": {
   "common_en": "Bromelia Tarantula",
   "family": "Theraphosidae",
@@ -25028,6 +25571,96 @@
    "Brazil"
   ]
  },
+ "pamphobeteus sp. hexa": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 147064,
+  "inat_name": "Pamphobeteus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/large.jpeg",
+    "credit": "(c) JDLS, some rights reserved (CC BY-NC), uploaded by JDLS",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/large.jpg",
+    "credit": "(c) John, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/large.jpeg",
+    "credit": "(c) Club de Observadores de Aves de Venecia, some rights reserved (CC BY-NC), uploaded by Club de Observadores de Aves de Venecia",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/large.jpg",
+    "credit": "(c) Jared Shorma, some rights reserved (CC BY), uploaded by Jared Shorma",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/large.jpeg",
+    "credit": "(c) lauracamacho32, some rights reserved (CC BY-NC), uploaded by lauracamacho32",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/large.jpeg",
+    "credit": "(c) andraescholz, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 154563434,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Pamphobeteus is a genus of tarantulas (family Theraphosidae) native to northwestern South America: Colombia, Ecuador, Peru, Bolivia and Brazil. It includes some of the largest spiders in the world. Pamphobeteus was first believed to be a member of the genus Lasidora, but was later distinguished by the lack of scopulae on the inferior side of the first leg femur and the differences in the organ for stridulation.",
+  "wiki": "https://en.wikipedia.org/wiki/Pamphobeteus",
+  "wild_in": [
+   "Colombia",
+   "Ecuador",
+   "Peru",
+   "Brazil"
+  ]
+ },
  "pamphobeteus sp. insignis": {
   "common_en": null,
   "family": "Theraphosidae",
@@ -25482,6 +26115,96 @@
   "common_en": null,
   "family": "Theraphosidae",
   "fetched": "2026-11-17",
+  "inat_id": 147064,
+  "inat_name": "Pamphobeteus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/large.jpeg",
+    "credit": "(c) JDLS, some rights reserved (CC BY-NC), uploaded by JDLS",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/large.jpg",
+    "credit": "(c) John, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/large.jpeg",
+    "credit": "(c) Club de Observadores de Aves de Venecia, some rights reserved (CC BY-NC), uploaded by Club de Observadores de Aves de Venecia",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/large.jpg",
+    "credit": "(c) Jared Shorma, some rights reserved (CC BY), uploaded by Jared Shorma",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/large.jpeg",
+    "credit": "(c) lauracamacho32, some rights reserved (CC BY-NC), uploaded by lauracamacho32",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/large.jpeg",
+    "credit": "(c) andraescholz, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 154563434,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Pamphobeteus is a genus of tarantulas (family Theraphosidae) native to northwestern South America: Colombia, Ecuador, Peru, Bolivia and Brazil. It includes some of the largest spiders in the world. Pamphobeteus was first believed to be a member of the genus Lasidora, but was later distinguished by the lack of scopulae on the inferior side of the first leg femur and the differences in the organ for stridulation.",
+  "wiki": "https://en.wikipedia.org/wiki/Pamphobeteus",
+  "wild_in": [
+   "Colombia",
+   "Ecuador",
+   "Peru",
+   "Brazil"
+  ]
+ },
+ "pamphobeteus sp. mirador": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
   "inat_id": 147064,
   "inat_name": "Pamphobeteus",
   "level": "genus",
@@ -30068,6 +30791,101 @@
    "Indonesia"
   ]
  },
+ "phormingochilus sp. sabah red": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 84866,
+  "inat_name": "Phormingochilus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/161664133/large.jpg",
+    "credit": "(c) Bob Zakaria, some rights reserved (CC BY-NC), uploaded by Bob Zakaria",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/161664133/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/336292575/large.jpg",
+    "credit": "(c) Zdeněk Mačát, some rights reserved (CC BY-NC), uploaded by Zdeněk Mačát",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/336292575/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/387359674/large.jpg",
+    "credit": "(c) Amber Lancaster, some rights reserved (CC BY-NC-SA)",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "obs": 218877243,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/387359674/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/597391151/large.jpg",
+    "credit": "(c) Renhart Jemi, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 329550062,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/597391151/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/94284365/large.jpg",
+    "credit": "(c) Les Day, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 59028315,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/94284365/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/204573051/large.jpg",
+    "credit": "(c) budak, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 120920855,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/204573051/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/148692433/large.jpg",
+    "credit": "(c) Albert Kang, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 90003323,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/148692433/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/85947374/large.jpg",
+    "credit": "(c) antonsrkn, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 54026470,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/85947374/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/583640716/large.jpg",
+    "credit": "(c) David Torres, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 322610221,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/583640716/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/583639519/large.jpg",
+    "credit": "(c) David Torres, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 322610220,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/583639519/medium.jpg"
+   }
+  ],
+  "subfamily": "Ornithoctoninae",
+  "summary": "Phormingochilus is a genus of spiders in the Theraphosidae family. It was first described in 1895 by Pocock. As of 2016, it contains 5 Asian species.",
+  "wiki": "https://en.wikipedia.org/wiki/Phormingochilus",
+  "wild_in": [
+   "Malaysia",
+   "Indonesia"
+  ]
+ },
  "phrixotrichus vulpinus": {
   "common_en": "Chilean Ocelot Tarantula",
   "family": "Theraphosidae",
@@ -32965,6 +33783,99 @@
   "summary": "",
   "wiki": null,
   "wild_in": []
+ },
+ "sericopelma sp. azureo": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 68731,
+  "inat_name": "Sericopelma",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/246504039/large.jpeg",
+    "credit": "(c) Anthony Ramírez Murillo, some rights reserved (CC BY-NC), uploaded by Anthony Ramírez Murillo",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/246504039/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/32815934/large.jpg",
+    "credit": "(c) Alan Rodríguez, some rights reserved (CC BY-NC), uploaded by Alan Rodríguez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/32815934/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/60303674/large.jpg",
+    "credit": "(c) Dan MacNeal, some rights reserved (CC BY), uploaded by Dan MacNeal",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/60303674/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/9678433/large.jpeg",
+    "credit": "(c) Neil Balchan, some rights reserved (CC BY-NC), uploaded by Neil Balchan",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/9678433/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/567788030/large.jpg",
+    "credit": "(c) Erika Meza Hamm, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 314359250,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/567788030/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/458348296/large.jpg",
+    "credit": "(c) geraldcr01, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 255727891,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/458348296/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/512428866/large.jpg",
+    "credit": "(c) Thomas Hiller (he/him), some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 285100696,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/512428866/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/320678509/large.jpeg",
+    "credit": "(c) Anthony Ramírez Murillo, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 183778668,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/320678509/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/744818760/large.jpg",
+    "credit": "(c) helloitsmeabug, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 405493127,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/744818760/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/752112196/large.jpg",
+    "credit": "(c) José De La Cruz Hernández-Bonilla, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 409091601,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/752112196/medium.jpg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Sericopelma is a genus of tarantula (family Theraphosidae), found in Central America from Nicaragua to Panama. The limits of the genus and its distribution have long been confused; it is closely related to the genus Aphonopelma. Sericopelma species are among the largest found in Central America. They can be kept as pets, although at least one species has been described as \"very aggressive\".",
+  "wiki": "https://en.wikipedia.org/wiki/Sericopelma",
+  "wild_in": [
+   "Costa Rica",
+   "Panama"
+  ]
  },
  "sericopelma sp. santa catalina": {
   "common_en": null,
@@ -38721,6 +39632,101 @@
   "subfamily": "Aviculariinae",
   "summary": "...",
   "wiki": "https://en.wikipedia.org/wiki/Ybyrapora diversipes",
+  "wild_in": [
+   "Brazil"
+  ]
+ },
+ "ybyrapora sooretama": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-07",
+  "inat_id": 779714,
+  "inat_name": "Ybyrapora sooretama",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/177858065/large.jpeg",
+    "credit": "(c) Marco Aurelio de Sena, some rights reserved (CC BY-NC), uploaded by Marco Aurelio de Sena",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/177858065/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/233924386/large.jpg",
+    "credit": "(c) Geovane Siqueira, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 137010625,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/233924386/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/462550666/large.jpg",
+    "credit": "(c) Nágyla Fachetti Coser, some rights reserved (CC BY-NC-SA)",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "obs": 257830569,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/462550666/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/617928262/large.jpg",
+    "credit": "(c) João P. Kloss, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 339657406,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/617928262/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/331266300/large.jpeg",
+    "credit": "(c) Nágyla Fachetti Coser, some rights reserved (CC BY-NC-SA)",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "obs": 189150609,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/331266300/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/631362223/large.jpg",
+    "credit": "(c) sheylarossi, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "obs": 346364637,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/631362223/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/400186684/large.jpg",
+    "credit": "(c) Geovane Siqueira, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 225696364,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/400186684/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/332697472/large.jpeg",
+    "credit": "(c) Nágyla Fachetti Coser, some rights reserved (CC BY-NC-SA)",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "obs": 189860544,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/332697472/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/476302270/large.jpg",
+    "credit": "(c) pedro_rodrigues_, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 265193780,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/476302270/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/332694661/large.jpg",
+    "credit": "(c) sheylarossi, some rights reserved (CC BY-SA)",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "obs": 189859364,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/332694661/medium.jpg"
+   }
+  ],
+  "subfamily": "Aviculariinae",
+  "summary": "",
+  "wiki": "http://en.wikipedia.org/wiki/Ybyrapora_sooretama",
   "wild_in": [
    "Brazil"
   ]
