@@ -34,7 +34,7 @@ At the bottom of the stock page, open **Shops checked**. It shows each shop as w
 
 ## Update now button
 
-The page is a static site, so the button asks GitHub to run the checker straight away, waits for it (about 3–4 minutes for all 19 shops, run side by side), and then loads the fresh results directly from the repo.
+The page is a static site, so the button asks GitHub to run the checker straight away, waits for it (about 3–4 minutes for all 20 shops, run side by side), and then loads the fresh results directly from the repo.
 
 It needs a GitHub token, entered once per browser. The page shows these steps the first time you tap it:
 

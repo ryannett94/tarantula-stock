@@ -56,6 +56,7 @@ orientothele bolostromus barychelidae
 
 # Misspellings and old names -> current hobby names.
 GENUS_FIX = {
+    "aphobopelma": "aphonopelma",
     "phormictopuss": "phormictopus", "aviculata": "avicularia", "tiltocatl": "tliltocatl",
     "ornith": "ornithoctoninae", "cheatopelma": "chaetopelma",
     "tlitocatl": "tliltocatl", "amazonicus": "amazonius", "avicuaria": "avicularia",
@@ -108,7 +109,7 @@ DESCRIPTOR = re.compile(r"^(blue|green|red|black|tiger|small|large|giant|dwarf|p
                         r"white|yellow|chilean|titan|lava|brown|pink|female|male|bird|earth|tree)$")
 LATIN_END = re.compile(r"(us|a|i|um|is|ae|es|or|ax|ex|ix|ii|on|ensis|ata|ina|oides)$")
 STOP = re.compile(r"^(cb|wc|af|am|mm|sa|s/a|juvenile|juvie|sling|slings|spiderling|spiderlings|female|"
-                  r"male|unsexed|adult|sub|semi|mature|pair|tarantula|cm|mm|ex|aka|the)$", re.I)
+                  r"male|unsexed|adult|young|sub|semi|mature|pair|tarantula|cm|mm|ex|aka|the)$", re.I)
 SIZE_WORDS = re.compile(
     r"\b(\d+(\.\d+)?\s*(-|to)?\s*\d*(\.\d+)?\s*(cm|mm|\"|inch(es)?)|cb|wc|\d+ left|sling[s]?|spiderling[s]?|"
     r"juvenile|juvie|sub[- ]?adult|semi[- ]?adult|s/a|adult|mature|female|male|unsexed|pair|af|am|mm|"
@@ -200,7 +201,7 @@ SP_ABBREV = {
     ("p", "rufus"): "aspinochilus rufus", ("c", "nepal"): "chilobrachys sp. nepal",
 }
 
-COLOUR_FORMS = ("phan cay",)
+COLOUR_FORMS = ("phan cay", "sabah")
 
 # Listings that give only a common name (or a garbled Latin one)
 NAME_ONLY = [

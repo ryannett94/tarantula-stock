@@ -108,6 +108,11 @@ vendors:
       - https://www.riverviewreptiles.co.uk/collections/jumping-spiders-and-other-spiders
       - https://www.riverviewreptiles.co.uk/collections/tarantulas
 
+  - name: Messy Tarantulas
+    base: https://messytarantulas.co.uk
+    listings:
+      - https://messytarantulas.co.uk/collections/all
+
   - name: Tarantula Room
     base: https://tarantularoom.co.uk
     listings:
