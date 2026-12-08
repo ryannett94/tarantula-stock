@@ -132,7 +132,7 @@
     <button class="linkish" id="setupClose">Close</button></div>
   <div style="color:var(--muted);margin:4px 0 0">Without this, <b>Update now</b> opens GitHub: tap <b>Run workflow</b> → green <b>Run workflow</b>, then come back. With a token, the button does it all itself.</div>
   <ol>
-    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>. Resource owner: <b>ryannett94</b>.</li>
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new?name=Spider+stock+update&amp;description=Update+now+button+on+the+stock+page&amp;target_name=ryannett94&amp;expires_in=365&amp;actions=write&amp;contents=read" target="_blank" rel="noopener">GitHub → new fine-grained token</a>. Resource owner: <b>ryannett94</b>.</li>
     <li>Repository access: <b>Only select repositories</b> → <b>tarantula-stock</b>.</li>
     <li>Choosing the repo gives <b>no permissions on its own</b> – that's the "no permissions" message. Under <b>Permissions</b>, tap <b>Add permissions</b> (or open <b>Repository permissions</b>) and add <b>Actions</b> and <b>Contents</b>.</li>
     <li>Set <b>Actions → Read and write</b>. Leave <b>Contents → Read-only</b>. (Metadata read-only gets added automatically.)</li>
