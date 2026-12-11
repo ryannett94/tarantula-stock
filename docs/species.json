@@ -665,6 +665,97 @@
   "wiki": null,
   "wild_in": []
  },
+ "amazonius burgessi": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-11",
+  "inat_id": 1376557,
+  "inat_name": "Amazonius burgessi",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/583982367/large.jpg",
+    "credit": "(c) Jarne, some rights reserved (CC BY-NC), uploaded by Jarne",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/583982367/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/591850086/large.jpg",
+    "credit": "(c) Sebastian Doak, some rights reserved (CC BY), uploaded by Sebastian Doak",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/591850086/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/498167769/large.jpg",
+    "credit": "(c) Ashton Reiser, some rights reserved (CC BY-NC), uploaded by Ashton Reiser",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/498167769/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/179498097/large.jpeg",
+    "credit": "(c) James Steamer, some rights reserved (CC BY-NC), uploaded by James Steamer",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/179498097/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/411124197/large.jpeg",
+    "credit": "(c) peytonking, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/411124197/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/401908010/large.jpg",
+    "credit": "(c) rpadilla_, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/401908010/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/361727349/large.jpg",
+    "credit": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
+    "from": "inat",
+    "license": "CC-BY-NC-ND",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/361727349/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/450628539/large.jpeg",
+    "credit": "(c) thewildgtrv, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 251806038,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/450628539/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/8214836/large.jpg",
+    "credit": "(c) Santiago Gutierrez, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 6492515,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8214836/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/153221113/large.jpeg",
+    "credit": "(c) EyVer, some rights reserved (CC BY-NC-ND)",
+    "from": "inat",
+    "license": "CC-BY-NC-ND",
+    "obs": 92529677,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/153221113/medium.jpeg"
+   }
+  ],
+  "subfamily": "Psalmopoeinae",
+  "summary": "Amazonius burgessi is a tarantula in the Amazonius genus, it was first described by Martin Hüsser in 2018. It is found in Leticia, Colombia and Iquitos, Peru, although it is likely also found in Ecuador. It is named after Joseph Burgess, who helped to collect important material for this study. It is fairly commonly bred and kept in captivity, with its common name being the Ghost Tree Spider. As the name suggests, it is an arboreal...",
+  "wiki": "https://en.wikipedia.org/wiki/Amazonius burgessi",
+  "wild_in": [
+   "Ecuador",
+   "Colombia",
+   "Peru"
+  ]
+ },
  "amazonius germani": {
   "common_en": "Orange Tree Tarantula",
   "family": "Theraphosidae",
@@ -2880,6 +2971,99 @@
    "Trinidad and Tobago",
    "Peru",
    "Suriname"
+  ]
+ },
+ "avicularia bicegoi": {
+  "common_en": "Grizzled Pinktoe Tarantula",
+  "family": "Theraphosidae",
+  "fetched": "2026-12-11",
+  "inat_id": 780794,
+  "inat_name": "Avicularia variegata",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315218096/large.jpg",
+    "credit": "(c) Peter Coxhead, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315218096/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315218107/large.jpg",
+    "credit": "(c) Peter Coxhead, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315218107/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315218113/large.jpg",
+    "credit": "(c) https://doi.org/10.3897/zookeys.659.10717, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315218113/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/332581428/large.jpeg",
+    "credit": "(c) LucaasBeckman, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 189796735,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/332581428/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/478202297/large.jpeg",
+    "credit": "(c) Edmar Michiles, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 266166459,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/478202297/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/572564293/large.jpg",
+    "credit": "(c) gabriel_aracno, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 316884457,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/572564293/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/588778337/large.jpg",
+    "credit": "(c) Sadie Hine, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 325214775,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/588778337/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/290972917/large.jpeg",
+    "credit": "(c) Adam Z. Lendvai, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 167938759,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/290972917/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/613283497/large.jpg",
+    "credit": "(c) Charlotte Kirchner, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 337373133,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/613283497/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/773119161/large.jpg",
+    "credit": "(c) André Freitas, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 419500528,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/773119161/medium.jpg"
+   }
+  ],
+  "subfamily": "Aviculariinae",
+  "summary": "",
+  "wiki": "https://en.wikipedia.org/wiki/Avicularia variegata",
+  "wild_in": [
+   "Brazil"
   ]
  },
  "avicularia braunshauseni": {
