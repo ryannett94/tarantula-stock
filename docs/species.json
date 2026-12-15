@@ -365,6 +365,97 @@
    "Brazil"
   ]
  },
+ "acanthoscurria juruenicola": {
+  "common_en": "Brazilian Orange-banded Tarantula",
+  "family": "Theraphosidae",
+  "fetched": "2026-12-15",
+  "inat_id": 779414,
+  "inat_name": "Acanthoscurria juruenicola",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/107846846/large.jpeg",
+    "credit": "(c) Pedro H. Martins, some rights reserved (CC BY-NC), uploaded by Pedro H. Martins",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/107846846/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/253392045/large.jpg",
+    "credit": "(c) Sidnei Dantas, some rights reserved (CC BY-SA), uploaded by Sidnei Dantas",
+    "from": "inat",
+    "license": "CC-BY-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/253392045/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/60313349/large.jpg",
+    "credit": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA), uploaded by Rich Hoyer",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/60313349/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/240172210/large.jpeg",
+    "credit": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA), uploaded by Rich Hoyer",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/240172210/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/243158543/large.jpeg",
+    "credit": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA), uploaded by Rich Hoyer",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/243158543/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/165203294/large.jpg",
+    "credit": "(c) Franciele Cristina 🕷, some rights reserved (CC BY-NC), uploaded by Franciele Cristina 🕷",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/165203294/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/352163885/large.jpg",
+    "credit": "(c) Reuber Brandão, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 199672337,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/352163885/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/498161816/large.jpg",
+    "credit": "(c) La Cambita Rurrenabaque, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 277437057,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/498161816/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/427627692/large.jpeg",
+    "credit": "(c) Diego Santana, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 240054920,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/427627692/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/169575375/large.jpeg",
+    "credit": "(c) Fábio Luis dos Santos, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 101527769,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/169575375/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Acanthoscurria juruenicola is a species of ground dwelling tarantula native to Brazil. Its common name is the Brazilian orange-banded tarantula and it is not often kept as a pet, but it can be given the right conditions. Typically, this species lives in conditions with 65-75% humidity with temperatures ranging from 76 to 85 degrees Fahrenheit. They can get up to 7 inches and, but their sex and environment are factors that can affect their size.",
+  "wiki": "https://en.wikipedia.org/wiki/Acanthoscurria juruenicola",
+  "wild_in": [
+   "Brazil",
+   "Bolivia"
+  ]
+ },
  "acanthoscurria maga": {
   "common_en": "Antilles Pink Patch",
   "family": "Theraphosidae",
@@ -25127,6 +25218,96 @@
    "Ecuador"
   ]
  },
+ "pamphobeteus sp. antinous big black": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-15",
+  "inat_id": 147064,
+  "inat_name": "Pamphobeteus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/large.jpeg",
+    "credit": "(c) JDLS, some rights reserved (CC BY-NC), uploaded by JDLS",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/77283102/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/large.jpg",
+    "credit": "(c) John, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/170265/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743784/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196257/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/large.jpeg",
+    "credit": "(c) Club de Observadores de Aves de Venecia, some rights reserved (CC BY-NC), uploaded by Club de Observadores de Aves de Venecia",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/59712940/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/large.jpg",
+    "credit": "(c) Jared Shorma, some rights reserved (CC BY), uploaded by Jared Shorma",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/67968192/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/large.jpeg",
+    "credit": "(c) Juan David Rodriguez Hurtado, some rights reserved (CC BY-NC), uploaded by Juan David Rodriguez Hurtado",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/66196298/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/large.jpeg",
+    "credit": "(c) Daniel Felipe Martínez Suárez, some rights reserved (CC BY-NC), uploaded by Daniel Felipe Martínez Suárez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/46743754/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/large.jpeg",
+    "credit": "(c) lauracamacho32, some rights reserved (CC BY-NC), uploaded by lauracamacho32",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7709269/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/large.jpeg",
+    "credit": "(c) andraescholz, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 154563434,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/267080727/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Pamphobeteus is a genus of tarantulas (family Theraphosidae) native to northwestern South America: Colombia, Ecuador, Peru, Bolivia and Brazil. It includes some of the largest spiders in the world. Pamphobeteus was first believed to be a member of the genus Lasidora, but was later distinguished by the lack of scopulae on the inferior side of the first leg femur and the differences in the organ for stridulation.",
+  "wiki": "https://en.wikipedia.org/wiki/Pamphobeteus",
+  "wild_in": [
+   "Colombia",
+   "Ecuador",
+   "Peru",
+   "Brazil"
+  ]
+ },
  "pamphobeteus sp. antinous cordillera": {
   "common_en": null,
   "family": "Theraphosidae",
@@ -29705,6 +29886,103 @@
     "license": "CC-BY-NC",
     "obs": 64781842,
     "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/104208231/medium.jpeg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Phormictopus is a genus of spiders in the family Theraphosidae (tarantulas) that occurs in the West Indies, mainly Cuba, with three species probably misplaced in this genus found in Brazil and Argentina.",
+  "wiki": "https://en.wikipedia.org/wiki/Phormictopus",
+  "wild_in": [
+   "Dominican Republic",
+   "Cuba",
+   "Haiti"
+  ]
+ },
+ "phormictopus sp. bauble": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-15",
+  "inat_id": 124392,
+  "inat_name": "Phormictopus",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/3159228/large.jpg",
+    "credit": "(c) René Durocher, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/3159228/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/228283728/large.jpg",
+    "credit": "(c) Alexis Felipe, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 133973160,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/228283728/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/340891323/large.jpeg",
+    "credit": "(c) Kristin A. Bakkegard, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 193928767,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/340891323/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/221810582/large.jpeg",
+    "credit": "(c) Brian Oakes Haiti Hunter, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 130428980,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/221810582/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/31288916/large.jpg",
+    "credit": "(c) José Garrido, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 20270934,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/31288916/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/233381844/large.jpeg",
+    "credit": "(c) James Bailey, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 136722941,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/233381844/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/67250222/large.jpeg",
+    "credit": "(c) René Durocher, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 42357260,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/67250222/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/12860014/large.jpg",
+    "credit": "(c) Wayne Fidler, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 9389033,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/12860014/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/304878334/large.jpg",
+    "credit": "(c) rickyp29, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 175429520,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/304878334/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/112346517/large.jpeg",
+    "credit": "(c) Clayton Burne, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 69258215,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/112346517/medium.jpeg"
    }
   ],
   "subfamily": "Theraphosinae",
