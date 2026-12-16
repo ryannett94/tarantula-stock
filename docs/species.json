@@ -34434,6 +34434,99 @@
   "wiki": null,
   "wild_in": []
  },
+ "sericopelma sp. azuero": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-16",
+  "inat_id": 68731,
+  "inat_name": "Sericopelma",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/246504039/large.jpeg",
+    "credit": "(c) Anthony Ramírez Murillo, some rights reserved (CC BY-NC), uploaded by Anthony Ramírez Murillo",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/246504039/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/32815934/large.jpg",
+    "credit": "(c) Alan Rodríguez, some rights reserved (CC BY-NC), uploaded by Alan Rodríguez",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/32815934/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/60303674/large.jpg",
+    "credit": "(c) Dan MacNeal, some rights reserved (CC BY), uploaded by Dan MacNeal",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/60303674/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/9678433/large.jpeg",
+    "credit": "(c) Neil Balchan, some rights reserved (CC BY-NC), uploaded by Neil Balchan",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/9678433/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/567788030/large.jpg",
+    "credit": "(c) Erika Meza Hamm, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 314359250,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/567788030/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/458348296/large.jpg",
+    "credit": "(c) geraldcr01, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 255727891,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/458348296/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/512428866/large.jpg",
+    "credit": "(c) Thomas Hiller (he/him), some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 285100696,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/512428866/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/320678509/large.jpeg",
+    "credit": "(c) Anthony Ramírez Murillo, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 183778668,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/320678509/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/744818760/large.jpg",
+    "credit": "(c) helloitsmeabug, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 405493127,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/744818760/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/752112196/large.jpg",
+    "credit": "(c) José De La Cruz Hernández-Bonilla, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 409091601,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/752112196/medium.jpg"
+   }
+  ],
+  "subfamily": "Theraphosinae",
+  "summary": "Sericopelma is a genus of tarantula (family Theraphosidae), found in Central America from Nicaragua to Panama. The limits of the genus and its distribution have long been confused; it is closely related to the genus Aphonopelma. Sericopelma species are among the largest found in Central America. They can be kept as pets, although at least one species has been described as \"very aggressive\".",
+  "wiki": "https://en.wikipedia.org/wiki/Sericopelma",
+  "wild_in": [
+   "Costa Rica",
+   "Panama"
+  ]
+ },
  "sericopelma sp. azureo": {
   "common_en": null,
   "family": "Theraphosidae",
