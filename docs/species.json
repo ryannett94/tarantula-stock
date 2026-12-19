@@ -933,6 +933,101 @@
    "French Guiana"
   ]
  },
+ "amazonius germania": {
+  "common_en": "Orange Tree Tarantulas",
+  "family": "Theraphosidae",
+  "fetched": "2026-12-19",
+  "inat_id": 1376556,
+  "inat_name": "Amazonius",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/275810046/large.jpg",
+    "credit": "(c) Jason van Weenen, some rights reserved (CC BY-NC), uploaded by Jason van Weenen",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/275810046/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/315398717/large.jpg",
+    "credit": "(c) susanmasta, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/315398717/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/234976129/large.jpeg",
+    "credit": "(c) Samuel Büttler, some rights reserved (CC BY-NC), uploaded by Samuel Büttler",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/234976129/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/177338513/large.jpeg",
+    "credit": "(c) Guillaume Delaitre, some rights reserved (CC BY), uploaded by Guillaume Delaitre",
+    "from": "inat",
+    "license": "CC-BY",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/177338513/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/60970436/large.jpeg",
+    "credit": "(c) smeierotto, some rights reserved (CC BY-NC), uploaded by smeierotto",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/60970436/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/300743075/large.jpeg",
+    "credit": "(c) Arnaud Aury, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 173192861,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/300743075/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/450628539/large.jpeg",
+    "credit": "(c) thewildgtrv, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 251806038,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/450628539/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/8214836/large.jpg",
+    "credit": "(c) Santiago Gutierrez, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 6492515,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8214836/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/546624219/large.jpg",
+    "credit": "(c) Olivier Claessens, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 303295405,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/546624219/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/174623100/large.png",
+    "credit": "(c) Guillaume Delaitre, some rights reserved (CC BY)",
+    "from": "inat",
+    "license": "CC-BY",
+    "obs": 104232626,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/174623100/medium.png"
+   }
+  ],
+  "subfamily": "Psalmopoeinae",
+  "summary": "Apollo Amazonius (Gr. Ἀμαζόνιος) was a cultic epithet of the Greek god Apollo, under which he was worshiped, and had a temple at Pyrrhichus in Laconia. The name was derived either from the belief that the mythological Amazons had penetrated into the Peloponnese region as far as Pyrrhichus, or that they themselves had founded Apollo's temple there.",
+  "wiki": "https://en.wikipedia.org/wiki/Amazonius",
+  "wild_in": [
+   "French Guiana",
+   "Colombia",
+   "Ecuador",
+   "Peru",
+   "Brazil"
+  ]
+ },
  "amazonius sp. caqueta": {
   "common_en": "Orange Tree Tarantulas",
   "family": "Theraphosidae",
@@ -3340,6 +3435,36 @@
    "French Guiana",
    "Peru"
   ]
+ },
+ "avicularia huriana": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-19",
+  "inat_id": 473631,
+  "inat_name": "Avicularia huriana",
+  "level": "species",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/118217365/large.jpg",
+    "credit": "(c) Nomole, some rights reserved (CC BY-NC), uploaded by Nomole",
+    "from": "inat",
+    "genus": "Avicularia",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/118217365/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/443485967/large.jpg",
+    "credit": "(c) 昆虫学liuye, some rights reserved (CC BY-NC), uploaded by 昆虫学liuye",
+    "from": "inat",
+    "genus": "Avicularia",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/443485967/medium.jpg"
+   }
+  ],
+  "subfamily": "Aviculariinae",
+  "summary": "",
+  "wiki": null,
+  "wild_in": []
  },
  "avicularia juruensis": {
   "common_en": "Yellow-banded Pinktoe Tarantula",
@@ -7255,6 +7380,100 @@
    "Sri Lanka",
    "China",
    "Thailand"
+  ]
+ },
+ "chilobrachys sp. cambodia": {
+  "common_en": null,
+  "family": "Theraphosidae",
+  "fetched": "2026-12-19",
+  "inat_id": 87407,
+  "inat_name": "Chilobrachys",
+  "level": "genus",
+  "photos": [
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/340705388/large.jpg",
+    "credit": "(c) Standa Pavouk, some rights reserved (CC BY-NC), uploaded by Standa Pavouk",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/340705388/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/8353264/large.jpg",
+    "credit": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC-SA)",
+    "from": "inat",
+    "license": "CC-BY-NC-SA",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8353264/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/322381821/large.jpeg",
+    "credit": "(c) 墨湖布清蛇, some rights reserved (CC BY-NC), uploaded by 墨湖布清蛇",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/322381821/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/204108995/large.jpg",
+    "credit": "(c) Arnab Deb, some rights reserved (CC BY-NC), uploaded by Arnab Deb",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/204108995/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/354143912/large.jpeg",
+    "credit": "(c) Haocong_Cat, some rights reserved (CC BY-NC), uploaded by Haocong_Cat",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/354143912/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/86895861/large.jpeg",
+    "credit": "(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 54606144,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/86895861/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/89875322/large.jpg",
+    "credit": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 56397870,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/89875322/medium.jpg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/442251303/large.jpeg",
+    "credit": "(c) Soham Gajre, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 247598976,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/442251303/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/174697658/large.jpeg",
+    "credit": "(c) Amila P Sumanapala, some rights reserved (CC BY-NC)",
+    "from": "inat",
+    "license": "CC-BY-NC",
+    "obs": 104281212,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/174697658/medium.jpeg"
+   },
+   {
+    "big": "https://inaturalist-open-data.s3.amazonaws.com/photos/254786252/large.jpg",
+    "credit": "(c) Paul Kingsnorth, some rights reserved (CC BY-NC-ND)",
+    "from": "inat",
+    "license": "CC-BY-NC-ND",
+    "obs": 148004045,
+    "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/254786252/medium.jpg"
+   }
+  ],
+  "subfamily": "Selenocosmiinae",
+  "summary": "Chilobrachys is a genus of spider in the family Theraphosidae, found in south and east Asia.",
+  "wiki": "http://en.wikipedia.org/wiki/Chilobrachys",
+  "wild_in": [
+   "India",
+   "Sri Lanka",
+   "Thailand",
+   "China"
   ]
  },
  "chilobrachys sp. kaeng krachan": {
